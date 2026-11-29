@@ -2,7 +2,7 @@
 
 Ismail LAHLOU — EMSI Rabat — numéro 16
 
-Projet Java 25 avec Maven. Ouvrir le `pom.xml` dans IntelliJ, puis lancer la méthode `main` de chaque classe après avoir traité l’exercice correspondant.
+Projet Java 25 avec Maven. Ouvrir le `pom.xml` dans IntelliJ, puis lancer la méthode `main` de chaque classe depuis la racine du projet. Les appels à Gemini utilisent la variable d’environnement `GEMINI_KEY`.
 
 | Classe | Exercice |
 | --- | --- |
@@ -15,9 +15,9 @@ Projet Java 25 avec Maven. Ouvrir le `pom.xml` dans IntelliJ, puis lancer la mé
 | `Test7Outils` | Assistant avec météo et géolocalisation |
 | `TestMeteo` | Essai direct de l’outil météo |
 
-Les méthodes `main` sont à compléter dans l’ordre. Les appels Gemini utiliseront la variable d’environnement `GEMINI_KEY`. L’énoncé demande un commit par exercice terminé, suivi d’un push sur GitHub.
+Pour `Test6Rag2`, télécharger le [support Machine Learning](http://richard.grin.free.fr/emsi/rabat-ia/supports/ml.pdf) et le placer à la racine sous le nom `ml.pdf`. `Test5Rag1 --marseille` essaie la variante Marseille en mémoire. `Test7Outils --coordonnees` sélectionne l’outil pluie seul, et `--log` active le journal des échanges.
 
-Vérification du projet sous Windows avec Java 25 :
+Compiler sous Windows avec Java 25 :
 
 ```powershell
 .\mvnw.cmd package
