@@ -1,6 +1,7 @@
 # TP 2 — Aide de ChatGPT
 
-La préparation du projet Maven, l’implémentation des exercices et les essais locaux ont été réalisés avec ChatGPT. La démarche Easy RAG et le code météo viennent du cours. Les deux points ci-dessous résument les principaux blocages techniques.
+
+ ChatGPT m’a aidé à préparer le projet Maven, à réaliser les essais locaux.. La démarche Easy RAG et le code météo viennent du cours. Les deux points ci-dessous résument les principaux blocages techniques.
 
 ## Test 4 — Modèle BGE introuvable
 
