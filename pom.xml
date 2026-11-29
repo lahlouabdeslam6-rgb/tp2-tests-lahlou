@@ -10,8 +10,8 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>25</maven.compiler.release>
-        <langchain4j.version>1.22.0</langchain4j.version>
-        <langchain4j.beta.version>${langchain4j.version}-beta32</langchain4j.beta.version>
+        <langchain4j.version>1.24.1</langchain4j.version>
+        <langchain4j.beta.version>${langchain4j.version}-beta34</langchain4j.beta.version>
     </properties>
 
     <dependencies>
@@ -24,6 +24,22 @@
             <groupId>dev.langchain4j</groupId>
             <artifactId>langchain4j-google-genai</artifactId>
             <version>${langchain4j.beta.version}</version>
+        </dependency>
+        <!-- Easy RAG apporte également le modèle BGE local utilisé dans le test 4. -->
+        <dependency>
+            <groupId>dev.langchain4j</groupId>
+            <artifactId>langchain4j-easy-rag</artifactId>
+            <version>${langchain4j.beta.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.google.code.gson</groupId>
+            <artifactId>gson</artifactId>
+            <version>2.14.0</version>
+        </dependency>
+        <dependency>
+            <groupId>ch.qos.logback</groupId>
+            <artifactId>logback-classic</artifactId>
+            <version>1.6.7</version>
         </dependency>
     </dependencies>
 
