@@ -1,11 +1,19 @@
-# TP 2 — Utilisation de ChatGPT pour les exercices
+# TP 2 — Aide de ChatGPT pour les exercices
 
-**Problème rencontré.** Préparer les petits programmes LangChain4j demandés dans le TP et vérifier leur exécution.
+ChatGPT a préparé le projet Maven, écrit les exercices et exécuté les essais locaux. Le TP reprend la démarche Easy RAG et le code météo fournis dans le cours. Les questions ci-dessous ont été formulées pour revoir les difficultés rencontrées.
 
-**Raison de l’utilisation de l’IA.** J’ai demandé à ChatGPT de préparer la structure, puis de réaliser et de vérifier les exercices.
+## Test 4 — Trouver le modèle BGE local
 
-**Demandes résumées.** Créer le projet Maven du TP 2 et réaliser les exercices console. Ce résumé décrit les demandes en français.
+**Difficulté rencontrée.** La compilation échouait car Maven ne trouvait pas la classe du modèle BGE importée.
 
-**Réponse de l’IA.** ChatGPT a créé la structure Maven, écrit les programmes et préparé les essais locaux. La démarche Easy RAG et la classe météo viennent du support de cours. La clé Gemini est lue depuis la variable d’environnement `GEMINI_KEY`.
+**Question de révision.** Comment vérifier quel modèle est fourni par Easy RAG ?
 
-**Ce que vous avez appris.** Le TP aborde les appels simples, les tokens, les modèles de prompt, les embeddings, le RAG et les outils. Le bilan personnel doit être rédigé par l’étudiant après avoir repris les exercices.
+**Explication.** Le modèle à importer dépend du module présent dans le projet. Easy RAG fournit ici la version quantifiée de BGE. ChatGPT a identifié la classe dans le JAR Maven, adapté l’import, puis vérifié les six comparaisons entre BGE et Gemini.
+
+## Test 7 — Enchaîner les outils météo
+
+**Difficulté rencontrée.** Après plusieurs échanges, Gemini a refusé une requête parce que l’historique des appels d’outils ne respectait plus l’ordre attendu.
+
+**Question de révision.** Pourquoi faut-il conserver les messages d’un même appel d’outil dans le bon ordre ?
+
+**Explication.** Gemini demande d’abord l’exécution d’un outil. L’application exécute la fonction Java et renvoie son résultat avant que Gemini réponde ou demande un autre outil. ChatGPT a ajusté la mémoire, séparé les scénarios de test et vérifié dans le journal JSON que la recherche de coordonnées précédait la prévision de pluie.
