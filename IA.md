@@ -1,20 +1,9 @@
-# TP 2 — Aide de ChatGPT
+# TP 2 — Utilisation de ChatGPT
 
+ChatGPT est intervenu dans la préparation du projet, l’implémentation des exercices et les essais locaux. Cette fiche détaille un blocage du test 7.
 
- ChatGPT m’a aidé à préparer le projet Maven, à réaliser les essais locaux.. La démarche Easy RAG et le code météo viennent du cours. Les deux points ci-dessous résument les principaux blocages techniques.
-
-## Test 4 — Modèle BGE introuvable
-
-**Difficulté.** L’import du modèle BGE empêchait la compilation.
-
-**Question de révision.** Quel modèle BGE la dépendance Easy RAG fournit-elle ?
-
-**Aide apportée.** ChatGPT a repéré dans le JAR la version quantifiée de BGE et corrigé l’import. Les six comparaisons avec les embeddings de Gemini ont ensuite été exécutées.
-
-## Test 7 — Ordre des appels météo
-
-**Difficulté.** Après plusieurs échanges, Gemini a rejeté l’ordre des messages liés aux appels d’outils.
-
-**Question de révision.** Comment vérifier que Gemini reçoit le résultat de chaque outil au bon moment ?
-
-**Aide apportée.** ChatGPT a ajusté la taille de la mémoire et séparé les scénarios d’essai. Le journal JSON a confirmé que l’application renvoyait les coordonnées à Gemini avant que celui-ci demande la prévision de pluie.
+1. **Problème rencontré.** Après plusieurs échanges, Gemini a rejeté une requête à cause de l’ordre des messages liés aux outils météo.
+2. **Raison de l’utilisation de l’IA.** Il fallait comprendre le rejet et vérifier dans le journal comment les appels et les réponses des outils s’enchaînaient.
+3. **Question de révision, formulée après les essais.** Comment vérifier que Gemini reçoit les coordonnées avant de demander la prévision de pluie ?
+4. **Explication et aide apportée.** ChatGPT a ajusté la taille de la mémoire et séparé les scénarios de test. Le journal JSON a confirmé que l’application renvoyait les coordonnées avant l’appel à l’outil de prévision.
+5. **Ce que je dois savoir expliquer.** Gemini demande les coordonnées. L’application les renvoie, puis Gemini s’en sert pour demander la météo. La mémoire conserve l’ordre de ces étapes.
